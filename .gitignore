@@ -1,0 +1,26 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Node / React frontend ---
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+
+# --- Go backend ---
+backend/shopping.db
+backend/.env
+backend/bin/
+backend/*.exe
+backend/*.out
+backend/vendor/
+backend/coverage.out
+
+# --- VS Code ---
+.vscode/
+
+# --- OS-specific ---
+*.swp
+*.swo
